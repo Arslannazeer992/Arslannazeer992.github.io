@@ -1,0 +1,73 @@
+:root{
+  --bg:#0b1220;
+  --card:#121a2b;
+  --text:#eaf0ff;
+  --muted:#b9c4e2;
+  --accent:#4ea1ff;
+  --border:rgba(255,255,255,.08);
+}
+*{box-sizing:border-box}
+body{
+  margin:0; font-family:system-ui,Segoe UI,Arial;
+  background: radial-gradient(1200px 600px at 20% 0%, rgba(78,161,255,.18), transparent),
+              radial-gradient(900px 500px at 90% 10%, rgba(160,120,255,.14), transparent),
+              var(--bg);
+  color:var(--text);
+}
+a{color:var(--accent); text-decoration:none}
+.container{max-width:1000px; margin:0 auto; padding:24px}
+.nav{
+  display:flex; justify-content:space-between; align-items:center;
+  padding:18px 24px; position:sticky; top:0; backdrop-filter: blur(10px);
+  background: rgba(11,18,32,.6); border-bottom:1px solid var(--border);
+}
+.logo{font-weight:800; font-size:20px}
+.logo span{color:var(--accent)}
+.nav nav{display:flex; gap:14px; align-items:center}
+.btn{
+  background:var(--accent); color:#06101f; padding:10px 14px;
+  border-radius:12px; font-weight:700;
+}
+.btn.ghost{
+  background:transparent; color:var(--text);
+  border:1px solid var(--border);
+}
+.hero{
+  display:grid; grid-template-columns: 1.6fr .9fr;
+  gap:18px; margin-top:20px;
+}
+.tag{color:var(--muted); margin:0 0 10px}
+h1{margin:0; font-size:40px; line-height:1.1}
+h1 span{color:var(--accent)}
+.sub{color:var(--muted); max-width:520px}
+.cta{display:flex; gap:12px; margin-top:14px; flex-wrap:wrap}
+.card{
+  background:var(--card); border:1px solid var(--border);
+  padding:18px; border-radius:16px;
+}
+.card ul{margin:10px 0 0; padding-left:18px; color:var(--muted)}
+.section{margin-top:36px}
+.section h2{margin:0 0 10px}
+.section p{color:var(--muted); line-height:1.6}
+.grid{display:flex; flex-wrap:wrap; gap:10px}
+.pill{
+  padding:10px 12px; border-radius:999px;
+  border:1px solid var(--border); background: rgba(255,255,255,.03);
+}
+.projects{display:grid; grid-template-columns:1fr 1fr 1fr; gap:14px}
+.project{
+  background:var(--card); border:1px solid var(--border);
+  padding:16px; border-radius:16px;
+}
+.project p{color:var(--muted)}
+.links{display:flex; gap:12px; margin-top:10px; flex-wrap:wrap}
+.footer{
+  text-align:center; color:var(--muted);
+  padding:24px; border-top:1px solid var(--border);
+  margin-top:40px;
+}
+@media (max-width:900px){
+  .hero{grid-template-columns:1fr}
+  .projects{grid-template-columns:1fr}
+  h1{font-size:34px}
+}
